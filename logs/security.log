@@ -1,0 +1,50 @@
+[2026-07-28 22:51:26] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:51:29] [WARNING] [auth_service.py:96] - Failed login attempt - wrong password for user: admin
+[2026-07-28 22:51:32] [WARNING] [auth_service.py:86] - Failed login attempt for non-existent user: ghost_user
+[2026-07-28 22:51:35] [WARNING] [auth_service.py:80] - Failed login attempt - empty fields from input: ''
+[2026-07-28 22:51:39] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:51:39] [INFO] [auth_service.py:129] - User 'admin' logged out.
+[2026-07-28 22:51:44] [INFO] [auth_service.py:116] - User 'emp001' successfully logged in with role 'Employee'.
+[2026-07-28 22:59:29] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:32] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:35] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:39] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:45] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:48] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:51] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:54] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 22:59:57] [WARNING] [auth_service.py:96] - Failed login attempt - wrong password for user: admin
+[2026-07-28 22:59:59] [WARNING] [auth_service.py:86] - Failed login attempt for non-existent user: ghost_user
+[2026-07-28 23:00:01] [WARNING] [auth_service.py:80] - Failed login attempt - empty fields from input: ''
+[2026-07-28 23:00:04] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:04] [INFO] [auth_service.py:129] - User 'admin' logged out.
+[2026-07-28 23:00:07] [INFO] [auth_service.py:116] - User 'emp001' successfully logged in with role 'Employee'.
+[2026-07-28 23:00:09] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:12] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:15] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:18] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:21] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:23] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:00:26] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:03:47] [WARNING] [auth_service.py:96] - Failed login attempt - wrong password for user: admin
+[2026-07-28 23:04:01] [WARNING] [auth_service.py:96] - Failed login attempt - wrong password for user: admin
+[2026-07-28 23:05:25] [WARNING] [auth_service.py:96] - Failed login attempt - wrong password for user: admin
+[2026-07-28 23:05:38] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:08:27] [INFO] [auth_service.py:129] - User 'admin' logged out.
+[2026-07-28 23:09:10] [INFO] [auth_service.py:116] - User 'hr_manager' successfully logged in with role 'HR Manager'.
+[2026-07-28 23:11:39] [INFO] [auth_service.py:129] - User 'hr_manager' logged out.
+[2026-07-28 23:12:26] [INFO] [auth_service.py:116] - User 'emp001' successfully logged in with role 'Employee'.
+[2026-07-28 23:23:31] [INFO] [auth_service.py:129] - User 'emp001' logged out.
+[2026-07-28 23:32:15] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-28 23:39:11] [INFO] [auth_service.py:129] - User 'admin' logged out.
+[2026-07-28 23:39:48] [INFO] [auth_service.py:116] - User 'hr_manager' successfully logged in with role 'HR Manager'.
+[2026-07-28 23:40:57] [INFO] [auth_service.py:129] - User 'hr_manager' logged out.
+[2026-07-28 23:41:37] [INFO] [auth_service.py:116] - User 'emp001' successfully logged in with role 'Employee'.
+[2026-07-28 23:43:03] [INFO] [auth_service.py:129] - User 'emp001' logged out.
+[2026-07-29 00:04:30] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-29 00:04:31] [INFO] [auth_service.py:116] - User 'admin' successfully logged in with role 'Administrator'.
+[2026-07-29 00:06:21] [INFO] [auth_service.py:129] - User 'admin' logged out.
+[2026-07-29 00:07:04] [INFO] [auth_service.py:116] - User 'hr_manager' successfully logged in with role 'HR Manager'.
+[2026-07-29 00:08:17] [INFO] [auth_service.py:129] - User 'hr_manager' logged out.
+[2026-07-29 00:08:58] [INFO] [auth_service.py:116] - User 'emp001' successfully logged in with role 'Employee'.
+[2026-07-29 00:10:03] [INFO] [auth_service.py:129] - User 'emp001' logged out.

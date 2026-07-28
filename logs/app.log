@@ -1,0 +1,345 @@
+[2026-07-28 22:47:31] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:47:31] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:47:33] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:47:33] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:47:34] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:47:34] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:49:43] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:49:43] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:49:46] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:49:46] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:49:46] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:49:46] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:49:46] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:49:46] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:49:49] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:49:49] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:49:49] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:49:49] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:49:50] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:49:50] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:49:52] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:49:52] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:49:52] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:49:52] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:49:53] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:49:53] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:49:57] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:49:57] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:49:57] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:49:57] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:50:39] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:50:39] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:50:42] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:50:42] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:50:42] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:50:42] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:50:42] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:50:42] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:50:44] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:50:44] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:50:44] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:50:44] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:50:44] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:50:45] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:50:47] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:50:47] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:50:47] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:50:47] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:50:47] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:50:47] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:50:50] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:50:50] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:50:50] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:50:50] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:22] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:22] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:25] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:25] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:25] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:25] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:26] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:26] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:28] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:28] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:28] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:28] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:29] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:29] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:32] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:32] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:32] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:32] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:32] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:32] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:35] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:35] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:35] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:35] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:35] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:35] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:38] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:38] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:38] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:38] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:39] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:39] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:43] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:43] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:43] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:43] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:44] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:44] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:47] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:47] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:47] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:47] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:47] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:47] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:53] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:53] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:53] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:53] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:53] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:53] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:51:59] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:51:59] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:51:59] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:51:59] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:51:59] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:51:59] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:52:05] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:52:05] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:52:05] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:52:05] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:26] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:26] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:28] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:28] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:28] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:28] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:29] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:29] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:31] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:31] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:31] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:31] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:32] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:32] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:35] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:35] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:35] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:35] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:35] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:35] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:38] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:38] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:38] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:38] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:39] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:40] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:45] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:45] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:45] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:45] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:45] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:45] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:48] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:48] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:48] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:48] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:48] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:48] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:51] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:51] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:51] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:51] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:51] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:51] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:53] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:53] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:53] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:53] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:54] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:54] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:56] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:56] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:56] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:56] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:57] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:57] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 22:59:59] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 22:59:59] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 22:59:59] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 22:59:59] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 22:59:59] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 22:59:59] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:01] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:01] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:01] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:01] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:01] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:01] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:04] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:04] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:04] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:04] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:04] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:04] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:06] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:06] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:06] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:06] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:07] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:07] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:09] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:09] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:09] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:09] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:09] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:10] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:12] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:12] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:12] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:12] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:12] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:12] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:14] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:14] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:14] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:14] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:15] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:15] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:17] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:17] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:17] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:17] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:18] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:18] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:20] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:20] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:20] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:20] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:21] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:21] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:23] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:23] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:23] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:23] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:23] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:23] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:25] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:25] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:25] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:26] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:26] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:26] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:29] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:29] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:29] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:29] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:29] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:29] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:31] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:31] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:31] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:31] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:32] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:32] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:34] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:34] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:34] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:34] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:00:34] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:00:34] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:00:36] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:00:36] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:00:37] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:00:37] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:01:12] [INFO] [main.py:57] - ============================================================
+[2026-07-28 23:01:12] [INFO] [main.py:58] - Enterprise Employee Attendance & Payroll System — Starting
+[2026-07-28 23:01:12] [INFO] [main.py:59] - ============================================================
+[2026-07-28 23:01:15] [INFO] [main.py:48] - Splash screen started.
+[2026-07-28 23:01:15] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:01:15] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:01:19] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:01:19] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:01:19] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:01:19] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:01:20] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:03:09] [INFO] [main.py:57] - ============================================================
+[2026-07-28 23:03:09] [INFO] [main.py:58] - Enterprise Employee Attendance & Payroll System — Starting
+[2026-07-28 23:03:09] [INFO] [main.py:59] - ============================================================
+[2026-07-28 23:03:10] [INFO] [main.py:48] - Splash screen started.
+[2026-07-28 23:03:10] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:03:10] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:03:12] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:03:12] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:03:12] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:03:12] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:03:14] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:03:47] [WARNING] [auth_controller.py:26] - Auth controller login failed: Invalid username or password.
+[2026-07-28 23:04:01] [WARNING] [auth_controller.py:26] - Auth controller login failed: Invalid username or password.
+[2026-07-28 23:05:25] [WARNING] [auth_controller.py:26] - Auth controller login failed: Invalid username or password.
+[2026-07-28 23:05:42] [INFO] [main.py:34] - Main dashboard launched for user: admin
+[2026-07-28 23:08:28] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:09:12] [INFO] [main.py:34] - Main dashboard launched for user: hr_manager
+[2026-07-28 23:11:40] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:12:28] [INFO] [main.py:34] - Main dashboard launched for user: emp001
+[2026-07-28 23:23:32] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:27:54] [INFO] [main.py:57] - ============================================================
+[2026-07-28 23:27:54] [INFO] [main.py:58] - Enterprise Employee Attendance & Payroll System — Starting
+[2026-07-28 23:27:54] [INFO] [main.py:59] - ============================================================
+[2026-07-28 23:27:55] [INFO] [main.py:48] - Splash screen started.
+[2026-07-28 23:27:56] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-28 23:27:56] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-28 23:27:58] [INFO] [seed.py:60] - Users seeded.
+[2026-07-28 23:27:58] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-28 23:27:58] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-28 23:27:58] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-28 23:28:00] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:32:19] [INFO] [main.py:34] - Main dashboard launched for user: admin
+[2026-07-28 23:39:12] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:39:50] [INFO] [main.py:34] - Main dashboard launched for user: hr_manager
+[2026-07-28 23:40:58] [INFO] [main.py:41] - Login window opened.
+[2026-07-28 23:41:39] [INFO] [main.py:34] - Main dashboard launched for user: emp001
+[2026-07-28 23:43:04] [INFO] [main.py:41] - Login window opened.
+[2026-07-29 00:00:12] [INFO] [main.py:57] - ============================================================
+[2026-07-29 00:00:12] [INFO] [main.py:58] - Enterprise Employee Attendance & Payroll System — Starting
+[2026-07-29 00:00:12] [INFO] [main.py:59] - ============================================================
+[2026-07-29 00:00:13] [INFO] [main.py:48] - Splash screen started.
+[2026-07-29 00:00:14] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-29 00:00:14] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-29 00:00:16] [INFO] [seed.py:60] - Users seeded.
+[2026-07-29 00:00:16] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-29 00:00:16] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-29 00:00:16] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-29 00:00:18] [INFO] [main.py:41] - Login window opened.
+[2026-07-29 00:03:30] [INFO] [main.py:57] - ============================================================
+[2026-07-29 00:03:30] [INFO] [main.py:58] - Enterprise Employee Attendance & Payroll System — Starting
+[2026-07-29 00:03:30] [INFO] [main.py:59] - ============================================================
+[2026-07-29 00:03:31] [INFO] [main.py:48] - Splash screen started.
+[2026-07-29 00:03:32] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-29 00:03:32] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-29 00:03:35] [INFO] [seed.py:60] - Users seeded.
+[2026-07-29 00:03:35] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-29 00:03:36] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-29 00:03:36] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-29 00:03:38] [INFO] [main.py:41] - Login window opened.
+[2026-07-29 00:04:35] [INFO] [main.py:34] - Main dashboard launched for user: admin
+[2026-07-29 00:06:22] [INFO] [main.py:41] - Login window opened.
+[2026-07-29 00:07:07] [INFO] [main.py:34] - Main dashboard launched for user: hr_manager
+[2026-07-29 00:08:19] [INFO] [main.py:41] - Login window opened.
+[2026-07-29 00:09:00] [INFO] [main.py:34] - Main dashboard launched for user: emp001
+[2026-07-29 00:10:04] [INFO] [main.py:41] - Login window opened.
+[2026-07-29 00:25:03] [INFO] [main.py:57] - ============================================================
+[2026-07-29 00:25:03] [INFO] [main.py:58] - Enterprise Employee Attendance & Payroll System — Starting
+[2026-07-29 00:25:03] [INFO] [main.py:59] - ============================================================
+[2026-07-29 00:25:05] [INFO] [main.py:48] - Splash screen started.
+[2026-07-29 00:25:05] [INFO] [connection.py:47] - Database schema initialized successfully.
+[2026-07-29 00:25:05] [INFO] [seed.py:38] - Departments seeded.
+[2026-07-29 00:25:10] [INFO] [seed.py:60] - Users seeded.
+[2026-07-29 00:25:10] [INFO] [seed.py:95] - Employees and leave balances seeded.
+[2026-07-29 00:25:10] [INFO] [seed.py:158] - Attendance records seeded.
+[2026-07-29 00:25:10] [INFO] [seed.py:204] - Enterprise Database Seeding Completed Successfully.
+[2026-07-29 00:25:12] [INFO] [main.py:41] - Login window opened.
